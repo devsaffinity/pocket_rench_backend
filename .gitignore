@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+uploads/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.test-uploads/
+.tmp/
+
+# Local only: client design references, editor and agent settings
+refs/
+.vscode/
+CLAUDE.md
